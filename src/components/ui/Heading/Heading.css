@@ -1,0 +1,27 @@
+.heading-level_1 {
+  font-size: 90px;
+}
+
+.heading-level_2 {
+  font-size: 60px;
+}
+
+.heading-level_3 {
+  font-size: 48px;
+}
+
+.heading-level_4 {
+  font-size: 32px;
+}
+
+.heading-color_dark {
+  color: var(--dark);
+}
+
+.heading-color_light {
+  color: var(--light);
+}
+
+.heading-color_accent {
+  color: var(--accent);
+}

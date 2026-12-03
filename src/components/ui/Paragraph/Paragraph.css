@@ -1,0 +1,19 @@
+.paragraph-level_1 {
+  font-size: 16px;
+}
+
+.paragraph-level_2 {
+  font-size: 12px;
+}
+
+.paragraph-color_dark {
+  color: var(--dark);
+}
+
+.paragraph-color_light {
+  color: var(--light);
+}
+
+.paragraph-color_accent {
+  color: var(--accent);
+}

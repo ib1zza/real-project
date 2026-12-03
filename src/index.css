@@ -1,0 +1,10 @@
+:root {
+  --accent: #ffd1dc;
+
+  --light: #f6f6f6;
+  --dark: #3d3d3d;
+}
+
+.text {
+  font-size: 18px;
+}
