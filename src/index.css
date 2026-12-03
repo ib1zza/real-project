@@ -1,5 +1,6 @@
 :root {
-  --accent: #ffd1dc;
+  --accent-light: #ffd1dc;
+  --accent: #ff89a4;
 
   --light: #f6f6f6;
   --dark: #3d3d3d;
