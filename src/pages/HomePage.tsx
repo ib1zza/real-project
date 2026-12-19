@@ -1,32 +1,13 @@
 import { Heading } from "../components/ui/Heading/Heading";
 import { Paragraph } from "../components/ui/Paragraph/Paragraph";
+import { Button } from "../components/ui/Button";
+import hero from "../assets/hero.png";
 
-export const HomePage: React.FC = () => {
-  return (
-    <div className="home-page">
-      <Heading level={1}>Example of heading 1</Heading>
-      <Heading level={2} color="accent">
-        Example of heading 2
-      </Heading>
-      <Heading level={3}>Example of heading 3</Heading>
-      <Heading level={4} color="accent">
-        Example of heading 4
-      </Heading>
-
-      <Paragraph>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus,
-        doloremque.
-      </Paragraph>
-
-      <Paragraph level={2}>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus,
-        doloremque.
-      </Paragraph>
-
-      <Paragraph level={2} color="accent">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus,
-        doloremque.
-      </Paragraph>
-    </div>
-  );
-};
+export const HomePage: React.FC = () => <section className="hero" aria-labelledby="hero-title">
+  <img className="hero__image" src={hero} alt="Праздничный торт с цветами" />
+  <div className="hero__content">
+    <Heading level={1} color="light"><span id="hero-title">Торты для<br className="hero__desktop-break" /> важных<br className="hero__desktop-break" /> поводов</span></Heading>
+    <Paragraph color="light">Создаём торты на заказ в Москве — для<br className="hero__desktop-break" /> дней рождения, свадеб, юбилеев<br className="hero__desktop-break" /> и корпоративных событий.</Paragraph>
+    <Button variant="light" href="#estimate">Узнать стоимость</Button>
+  </div>
+</section>;

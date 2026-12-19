@@ -1,12 +1,11 @@
 import { Outlet } from "react-router";
-// import { Header } from "./Header/Header";
+import Header from "../widget/Header/Header";
 
 
 export const DefaultLayout: React.FC = () => {
   return (
     <main className="page">
-      {/* <Header /> */}
-      <div>header</div>
+      <Header />
       <div className="page__content">
         <Outlet />
       </div>
